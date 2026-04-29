@@ -1,0 +1,100 @@
+body{
+    background-color: rgb(82, 203, 203);
+}
+.padre{
+    background-color: rgb(51, 214, 51);
+    padding: 5px;
+}
+header{
+    width: 99%;
+    background-color: rgb(215, 247, 87);
+    margin: 5px;
+}
+.Logo{
+    width: 50px;
+    height: 50px;
+    padding: 5px;
+}
+.Titulo{
+    width: 100%;
+    height: 50px;
+    font-size: 50px;
+    color: blue;
+    font-family: Georgia;
+    text-align: center;
+    text-decoration: solid;
+    padding: 5px;
+    margin: 5px;
+}
+nav{
+    width: 99%;
+    height: 60px;
+    background-color: rgb(73, 225, 174);
+    margin: 5px;
+}
+.caja{
+    width: 100px;
+    border: 2px;
+    border-style: outset;
+    border-radius: 10px;
+    height: 35px;
+    background-color: rgb(180, 209, 209);
+    text-align: center;
+    padding: 5px;
+    margin: 5px;
+
+}
+section{
+    background-color: aliceblue;
+    margin: 5px;
+}
+footer{
+    background-color: aliceblue;
+    margin: 5px;
+    padding: 5px;
+    width: 98.4%;
+    height: 50px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+a:hover{
+    color: blueviolet;
+    font-family: cursive;
+}
+section{
+    font-family: cursive;
+    padding: 15px;
+    background-color:beige;text-align: justify;
+}
+.umsafoto{
+    width: 99%;
+    height: 600px;
+}
+.perso{
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+.tabla{
+    margin: 5px;
+    border: 3px solid rgb(222, 163, 13);
+    border-collapse: collapse;
+    padding: 10px;
+}
+#logo{
+    width: 75px;
+    height: 75px;
+}
+.nom{
+    font-style: normal;
+    text-align: center;
+}
+#diagr{
+    width: 300px;
+    height: 500px;
+}
+.algoritmo{
+    text-align: center;
+}
